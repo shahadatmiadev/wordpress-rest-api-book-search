@@ -1,0 +1,76 @@
+/* book-search.css */
+
+/* container */
+#book-search-app {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 20px 25px;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* heading */
+#book-search-app h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+/* input + button */
+#book-search-input {
+    width: 70%;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: border 0.3s;
+}
+
+#book-search-input:focus {
+    border-color: #0073aa;
+}
+
+#book-search-btn {
+    padding: 10px 20px;
+    margin-left: 10px;
+    background: #0073aa;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+#book-search-btn:hover {
+    background: #005177;
+}
+
+/* results list */
+#book-search-results {
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+}
+
+#book-search-results li {
+    background: #f9f9f9;
+    margin-bottom: 12px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#book-search-results li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#book-search-results strong {
+    color: #0073aa;
+    font-size: 18px;
+}
